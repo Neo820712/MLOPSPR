@@ -1,0 +1,38 @@
+# Crear .gitignore
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+env/
+venv/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDEs
+.vscode/
+.idea/
+
+# Airflow
+logs/
+*.log
+
+# MLflow
+mlruns/
+
+# Docker
+*.pid
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath ".gitignore" -Encoding utf8
